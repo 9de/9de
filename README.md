@@ -43,35 +43,10 @@
 <!--  <img src="https://github-profile-trophy.vercel.app/?username=9de&theme=darkhub&no-frame=true&no-bg=false&margin-w=4" alt="GitHub Trophies"/>-->
 <!--</p>-->
 
-## 🔗 Connect With Me
-
-<p align="center">
-  <a href="mailto:aldakheel@duck.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/9de">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-## 📝 Note
-
-<p>
-  <em>
-    I've removed the "Connect with me on Discord" part, since I’ve deleted my account (I now only use a private one with my family). Thank you!
-  </em>
-</p>
-
-<p>
-  <em>
-   I'm no longer interested in Minecraft, so I've deleted all repositories related to my Minecraft projects. Thank you!
-  </em>
-</p>
-
 <br>
 
 ---
 
 <p align="center">
-  <em>✨ If you have any suggestions or want to help, feel free to reach out! ✨</em>
+  <em>✨ If you have any suggestions, feel free to reach out! ✨</em>
 </p>
