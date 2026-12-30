@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Turki — @9de</title>
+  <desc id="desc">Turki, a developer in Riyadh, Saudi Arabia, building web tools, Minecraft mods, IP utilities and Android head-unit ports.</desc>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .glow-a { animation: driftA 16s ease-in-out infinite; }
+    .glow-b { animation: driftB 20s ease-in-out infinite; }
+    .glow-c { animation: driftC 18s ease-in-out infinite; }
+    .cursor { animation: blink 1.15s steps(1, end) infinite; }
+    @keyframes driftA { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(24px, -14px); } }
+    @keyframes driftB { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-20px, 16px); } }
+    @keyframes driftC { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-16px, -10px); } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .glow-a, .glow-b, .glow-c { animation: none; }
+      .cursor { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="frame">
+      <rect width="1280" height="360" rx="28"/>
+    </clipPath>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#070B16"/>
+      <stop offset="0.52" stop-color="#0B1326"/>
+      <stop offset="1" stop-color="#0A1020"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 30) scale(500 440)">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.32"/>
+      <stop offset="0.5" stop-color="#0EA5E9" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(20 400) scale(460 380)">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.40"/>
+      <stop offset="0.55" stop-color="#6D28D9" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#6D28D9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1180 350) scale(300 250)">
+      <stop offset="0" stop-color="#F59E0B" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="nameGrad" x1="62" y1="100" x2="300" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#E0F2FE"/>
+      <stop offset="1" stop-color="#7DD3FC"/>
+    </linearGradient>
+
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#E879F9"/>
+    </linearGradient>
+
+    <linearGradient id="edge" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <linearGradient id="cardGrad" x1="664" y1="52" x2="1216" y2="308" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0E1830"/>
+      <stop offset="1" stop-color="#070B15"/>
+    </linearGradient>
+    <linearGradient id="cardStroke" x1="664" y1="52" x2="1216" y2="308" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.30"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#E2E8F0" fill-opacity="0.08"/>
+    </pattern>
+
+    <filter id="shadow" x="600" y="10" width="680" height="370" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#01040D" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- background + drifting glows + dot grid -->
+    <rect width="1280" height="360" fill="url(#bg)"/>
+    <g class="glow-a"><rect x="-160" y="-160" width="1600" height="680" fill="url(#glowCyan)"/></g>
+    <g class="glow-b"><rect x="-160" y="-160" width="1600" height="680" fill="url(#glowViolet)"/></g>
+    <g class="glow-c"><rect x="-160" y="-160" width="1600" height="680" fill="url(#glowAmber)"/></g>
+    <rect width="1280" height="360" fill="url(#dots)"/>
+
+    <!-- location pill -->
+    <rect x="64" y="46" width="276" height="36" rx="18" fill="#0E7490" fill-opacity="0.20" stroke="#22D3EE" stroke-opacity="0.36"/>
+    <g transform="translate(82 54) scale(0.75)" stroke="#5EEAD4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+      <circle cx="12" cy="10" r="3"/>
+    </g>
+    <text class="sans" x="112" y="70.5" font-size="14" font-weight="700" letter-spacing="1.7" fill="#99F6E4">RIYADH, SAUDI ARABIA</text>
+
+    <!-- name + handle -->
+    <text class="sans" x="60" y="172" font-size="96" font-weight="800" letter-spacing="-2" fill="url(#nameGrad)">Turki</text>
+    <rect x="310" y="124" width="86" height="36" rx="10" fill="#FFFFFF" fill-opacity="0.06" stroke="#7DD3FC" stroke-opacity="0.38"/>
+    <text class="mono" x="353" y="148.5" text-anchor="middle" font-size="19" font-weight="700" fill="#7DD3FC">@9de</text>
+
+    <!-- taglines -->
+    <text class="sans" x="64" y="222" font-size="23" font-weight="600" fill="#E2E8F0">Web tools, Minecraft mods &amp; head-unit ports.</text>
+    <text class="sans" x="64" y="252" font-size="18" font-weight="500" fill="#94A3B8">IP utilities, experiments &amp; open-source side quests.</text>
+
+    <!-- stat chips -->
+    <g class="sans" font-size="15.5" font-weight="500" fill="#AEBBD0">
+      <rect x="64" y="285" width="146" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.10"/>
+      <text x="137" y="311" text-anchor="middle"><tspan font-size="19" font-weight="800" fill="#67E8F9">22</tspan><tspan> public repos</tspan></text>
+
+      <rect x="220" y="285" width="118" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.10"/>
+      <text x="279" y="311" text-anchor="middle"><tspan font-size="19" font-weight="800" fill="#C4B5FD">6</tspan><tspan> languages</tspan></text>
+
+      <rect x="348" y="285" width="122" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.10"/>
+      <text x="409" y="311" text-anchor="middle"><tspan font-size="19" font-weight="800" fill="#FCD34D">7</tspan><tspan> live demos</tspan></text>
+
+      <rect x="480" y="285" width="148" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.10"/>
+      <text x="554" y="311" text-anchor="middle"><tspan font-size="19" font-weight="800" fill="#6EE7B7">2021</tspan><tspan> on GitHub</tspan></text>
+    </g>
+
+    <!-- small accents -->
+    <g stroke="#67E8F9" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round">
+      <path d="M636 40v12M630 46h12"/>
+    </g>
+    <path d="M1242 320l2.6 7.4 7.4 2.6-7.4 2.6-2.6 7.4-2.6-7.4-7.4-2.6 7.4-2.6z" fill="#C4B5FD" fill-opacity="0.7"/>
+
+    <!-- terminal window -->
+    <rect x="664" y="52" width="552" height="256" rx="18" fill="url(#cardGrad)" fill-opacity="0.92" stroke="url(#cardStroke)" stroke-width="1.2" filter="url(#shadow)"/>
+    <circle cx="692" cy="73" r="6" fill="#FF5F57"/>
+    <circle cx="714" cy="73" r="6" fill="#FEBC2E"/>
+    <circle cx="736" cy="73" r="6" fill="#28C840"/>
+    <text class="mono" x="940" y="78" text-anchor="middle" font-size="13.5" fill="#7C8BA1">turki@9de — zsh</text>
+    <line x1="664" y1="94" x2="1216" y2="94" stroke="#FFFFFF" stroke-opacity="0.07"/>
+
+    <g class="mono" font-size="17">
+      <text x="692" y="125"><tspan fill="#38BDF8">~</tspan><tspan fill="#51607A"> $ </tspan><tspan fill="#F1F5F9">whoami</tspan></text>
+      <text x="692" y="153"><tspan fill="#FDE68A" font-weight="600">turki</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#AEBBD0">developer · riyadh, saudi arabia</tspan></text>
+      <text x="692" y="181"><tspan fill="#38BDF8">~</tspan><tspan fill="#51607A"> $ </tspan><tspan fill="#F1F5F9">ls projects/</tspan></text>
+      <text x="692" y="209"><tspan fill="#67E8F9">auramirror/</tspan><tspan>  </tspan><tspan fill="#C4B5FD">rosterops/</tspan><tspan>  </tspan><tspan fill="#FCD34D">ipsentry/</tspan><tspan>  </tspan><tspan fill="#6EE7B7">tablist-mc/</tspan></text>
+      <text x="692" y="237"><tspan fill="#38BDF8">~</tspan><tspan fill="#51607A"> $ </tspan><tspan fill="#F1F5F9">cat motto.txt</tspan></text>
+      <text x="692" y="265"><tspan fill="#64748B">"</tspan><tspan fill="#FDE68A">99% vibe coded, 100% shipped.</tspan><tspan fill="#64748B">"</tspan></text>
+      <text x="692" y="293"><tspan fill="#38BDF8">~</tspan><tspan fill="#51607A"> $ </tspan><tspan class="cursor" fill="#67E8F9">█</tspan></text>
+    </g>
+
+    <!-- top accent bar -->
+    <rect x="0" y="0" width="1280" height="5" fill="url(#barGrad)"/>
+  </g>
+
+  <!-- outer border -->
+  <rect x="0.75" y="0.75" width="1278.5" height="358.5" rx="27.25" stroke="url(#edge)" stroke-width="1.5"/>
+</svg>

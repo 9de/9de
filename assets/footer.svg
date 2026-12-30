@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="120" viewBox="0 0 1280 120" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Thanks for stopping by</title>
+  <desc id="desc">Terminal prompt reading: echo "thanks for stopping by" — with a note to open an issue on any repo for suggestions, ideas or collabs.</desc>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .cursor { animation: blink 1.15s steps(1, end) infinite; }
+    .glow-a { animation: driftA 18s ease-in-out infinite; }
+    .glow-b { animation: driftB 22s ease-in-out infinite; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes driftA { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(22px, -10px); } }
+    @keyframes driftB { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-18px, 12px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor { animation: none; opacity: 1; }
+      .glow-a, .glow-b { animation: none; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="frame">
+      <rect width="1280" height="120" rx="28"/>
+    </clipPath>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#070B16"/>
+      <stop offset="0.52" stop-color="#0B1326"/>
+      <stop offset="1" stop-color="#0A1020"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1080 10) scale(420 200)">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 130) scale(440 210)">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#6D28D9" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E879F9"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+
+    <linearGradient id="edge" x1="0" y1="0" x2="1280" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.20"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#E2E8F0" fill-opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="120" fill="url(#bg)"/>
+    <g class="glow-a"><rect x="-160" y="-160" width="1600" height="440" fill="url(#glowCyan)"/></g>
+    <g class="glow-b"><rect x="-160" y="-160" width="1600" height="440" fill="url(#glowViolet)"/></g>
+    <rect width="1280" height="120" fill="url(#dots)"/>
+
+    <text class="mono" x="640" y="50" text-anchor="middle" font-size="20"><tspan fill="#38BDF8">~</tspan><tspan fill="#51607A"> $ </tspan><tspan fill="#F1F5F9">echo </tspan><tspan fill="#64748B">"</tspan><tspan fill="#FDE68A">thanks for stopping by</tspan><tspan fill="#64748B">"</tspan><tspan> </tspan><tspan class="cursor" fill="#67E8F9">█</tspan></text>
+    <text class="sans" x="640" y="84" text-anchor="middle" font-size="15.5" font-weight="500" fill="#94A3B8">Suggestions, ideas or collabs? Open an issue on any repo — always happy to hear from you.</text>
+
+    <rect x="0" y="116" width="1280" height="4" fill="url(#barGrad)"/>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1278.5" height="118.5" rx="27.25" stroke="url(#edge)" stroke-width="1.5"/>
+</svg>
