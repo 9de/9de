@@ -46,20 +46,73 @@ My bio says *99% vibe coded*. The other 1% is stubborn debugging.
       Browser-based esports roster manager for CDL &amp; Challengers teams: add, move and retire players across four languages, all saved locally in the browser.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/9de/IPSentry"><img src="assets/shots/ipsentry.jpg" alt="IP Intelligence Pro dashboard showing IP basics, geolocation, network details and risk flags" width="100%" /></a>
+      <a href="https://github.com/9de/Mindful-Journal"><img src="assets/shots/mindful-journal.jpg" alt="Mindful Journal interface showing the entry editor and previous entries panel" width="100%" /></a>
       <br /><br />
-      <a href="https://github.com/9de/IPSentry"><b>IPSentry</b></a> <sub><code>HTML</code> · <code>Tailwind</code> · <a href="https://9de.github.io/IPSentry/">Live demo ↗</a></sub>
+      <a href="https://github.com/9de/Mindful-Journal"><b>Mindful-Journal</b></a> <sub><code>JS</code> · MIT · <a href="https://9de.github.io/Mindful-Journal/">Live demo ↗</a></sub>
       <br />
-      IP intelligence dashboard for any address: geolocation, ASN and network details, plus VPN, proxy, Tor and datacenter risk flags.
+      Privacy-focused journaling app with Markdown formatting, mood tracking, tags, search and writing streaks. Everything stays in your browser.
     </td>
   </tr>
 </table>
 
 ## 📦 More Projects
 
-| 🧱 Minecraft | 🌐 Web & Tools | 🛰️ IP & Utilities |
-| :--- | :--- | :--- |
-| **[ExtendedTabList-MC](https://github.com/9de/ExtendedTabList-MC)** · `Java`<br/>Forge 1.8.9 client mod that removes the tab-list limit and lays out every online player in auto-scaling columns.<br/><br/>**[TeamManager](https://github.com/9de/TeamManager)** · `Java`<br/>Spigot/Bukkit plugin for creating, coloring and managing server teams, with permissions and tab completion.<br/><br/>**[ip-info-plugin](https://github.com/9de/ip-info-plugin)** · `Java`<br/>Spigot plugin that logs location, ASN, company and VPN / proxy flags for every connecting player.<br/><br/>**[minecraft-ip-checker](https://github.com/9de/minecraft-ip-checker)** · `JS`<br/>Node.js Minecraft server that tells joining players their IP, ISP, location and timezone in chat. | **[Mindful-Journal](https://github.com/9de/Mindful-Journal)** · `JS` · [Live](https://9de.github.io/Mindful-Journal/)<br/>Privacy-focused journaling app with Markdown, mood tracking, tags, search and writing streaks.<br/><br/>**[Expense-Tracking-System](https://github.com/9de/Expense-Tracking-System)** · `JS` · [Live](https://9de.github.io/Expense-Tracking-System/)<br/>Arabic, RTL-first expense tracker with salary planning, categories, charts and local-only storage.<br/><br/>**[daily-improvement-checklist](https://github.com/9de/daily-improvement-checklist)** · `JS` · [Live](https://9de.github.io/daily-improvement-checklist/)<br/>Arabic daily self-improvement checklist with progress tracking, custom tasks and light/dark themes.<br/><br/>**[json-page](https://github.com/9de/json-page)** · `CSS` · [Live](https://9de.github.io/json-page/)<br/>Paste JSON and open it neatly formatted in a new tab. Zero dependencies, works offline. | **[Minecraft-usernames-to-uuid](https://github.com/9de/Minecraft-usernames-to-uuid)** · `JS`<br/>Bulk username → UUID lookup via PlayerDB, as a Node.js CLI, plus a [web version](https://github.com/9de/mc-ign-to-uuid-web) ([live](https://9de.github.io/mc-ign-to-uuid-web/)).<br/><br/>**[subnet-ip-generator](https://github.com/9de/subnet-ip-generator)** · `Python`<br/>Generates random IPv4 addresses inside any subnet, with validation, history and clipboard copy.<br/><br/>**[IP-Range-Web-Title-Checker](https://github.com/9de/IP-Range-Web-Title-Checker)** · `Python`<br/>Concurrent scanner that walks an IP range over HTTP/HTTPS and collects page titles to CSV.<br/><br/>**[COD-IP-Blocker](https://github.com/9de/COD-IP-Blocker)** · `Docs`<br/>Community reference of Middle East server IP ranges used by Call of Duty. |
+<table>
+  <tr>
+    <th align="left" width="34%">🧱 Minecraft</th>
+    <th align="left" width="32%">🌐 Web &amp; Tools</th>
+    <th align="left" width="34%">🛰️ IP &amp; Utilities</th>
+  </tr>
+  <tr>
+    <td width="34%" valign="top">
+      <a href="https://github.com/9de/ExtendedTabList-MC"><b>ExtendedTabList-MC</b></a> · <code>Java</code>
+      <br />
+      Forge 1.8.9 client mod that removes the tab-list limit and lays out every online player in auto-scaling columns.
+      <br /><br />
+      <a href="https://github.com/9de/TeamManager"><b>TeamManager</b></a> · <code>Java</code>
+      <br />
+      Spigot/Bukkit plugin for creating, coloring and managing server teams, with permissions and tab completion.
+      <br /><br />
+      <a href="https://github.com/9de/ip-info-plugin"><b>ip-info-plugin</b></a> · <code>Java</code>
+      <br />
+      Spigot plugin that logs location, ASN, company and VPN / proxy flags for every connecting player.
+      <br /><br />
+      <a href="https://github.com/9de/minecraft-ip-checker"><b>minecraft-ip-checker</b></a> · <code>JS</code>
+      <br />
+      Node.js Minecraft server that tells joining players their IP, ISP, location and timezone in chat.
+    </td>
+    <td width="32%" valign="top">
+      <a href="https://github.com/9de/Expense-Tracking-System"><b>Expense-Tracking-System</b></a> · <code>JS</code> · <a href="https://9de.github.io/Expense-Tracking-System/">Live</a>
+      <br />
+      Arabic, RTL-first expense tracker with salary planning, categories, charts and local-only storage.
+      <br /><br />
+      <a href="https://github.com/9de/daily-improvement-checklist"><b>daily-improvement-checklist</b></a> · <code>JS</code> · <a href="https://9de.github.io/daily-improvement-checklist/">Live</a>
+      <br />
+      Arabic daily self-improvement checklist with progress tracking, custom tasks and light/dark themes.
+      <br /><br />
+      <a href="https://github.com/9de/json-page"><b>json-page</b></a> · <code>CSS</code> · <a href="https://9de.github.io/json-page/">Live</a>
+      <br />
+      Paste JSON and open it neatly formatted in a new tab. Zero dependencies, works offline.
+    </td>
+    <td width="34%" valign="top">
+      <a href="https://github.com/9de/Minecraft-usernames-to-uuid"><b>Minecraft-usernames-to-uuid</b></a> · <code>JS</code>
+      <br />
+      Bulk username → UUID lookup via PlayerDB, as a Node.js CLI, plus a <a href="https://github.com/9de/mc-ign-to-uuid-web">web version</a> (<a href="https://9de.github.io/mc-ign-to-uuid-web/">live</a>).
+      <br /><br />
+      <a href="https://github.com/9de/subnet-ip-generator"><b>subnet-ip-generator</b></a> · <code>Python</code>
+      <br />
+      Generates random IPv4 addresses inside any subnet, with validation, history and clipboard copy.
+      <br /><br />
+      <a href="https://github.com/9de/IP-Range-Web-Title-Checker"><b>IP-Range-Web-Title-Checker</b></a> · <code>Python</code>
+      <br />
+      Concurrent scanner that walks an IP range over HTTP/HTTPS and collects page titles to CSV.
+      <br /><br />
+      <a href="https://github.com/9de/COD-IP-Blocker"><b>COD-IP-Blocker</b></a> · <code>Docs</code>
+      <br />
+      Community reference of Middle East server IP ranges used by Call of Duty.
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <img src="assets/footer.svg" alt="~ $ echo &quot;thanks for stopping by&quot;. Suggestions, ideas or collabs? Open an issue on any repo." width="100%" />

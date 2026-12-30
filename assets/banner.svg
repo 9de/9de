@@ -110,7 +110,7 @@
       <text x="279" y="311" text-anchor="middle"><tspan font-size="19" font-weight="800" fill="#C4B5FD">6</tspan><tspan> languages</tspan></text>
 
       <rect x="348" y="285" width="122" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.10"/>
-      <text x="409" y="311" text-anchor="middle"><tspan font-size="19" font-weight="800" fill="#FCD34D">7</tspan><tspan> live demos</tspan></text>
+      <text x="409" y="311" text-anchor="middle"><tspan font-size="19" font-weight="800" fill="#FCD34D">6</tspan><tspan> live demos</tspan></text>
 
       <rect x="480" y="285" width="148" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.10"/>
       <text x="554" y="311" text-anchor="middle"><tspan font-size="19" font-weight="800" fill="#6EE7B7">2021</tspan><tspan> on GitHub</tspan></text>
@@ -133,7 +133,7 @@
       <text x="692" y="125"><tspan fill="#38BDF8">~</tspan><tspan fill="#51607A"> $ </tspan><tspan fill="#F1F5F9">whoami</tspan></text>
       <text x="692" y="153"><tspan fill="#FDE68A" font-weight="600">turki</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#AEBBD0">developer · riyadh, saudi arabia</tspan></text>
       <text x="692" y="181"><tspan fill="#38BDF8">~</tspan><tspan fill="#51607A"> $ </tspan><tspan fill="#F1F5F9">ls projects/</tspan></text>
-      <text x="692" y="209"><tspan fill="#67E8F9">auramirror/</tspan><tspan>  </tspan><tspan fill="#C4B5FD">rosterops/</tspan><tspan>  </tspan><tspan fill="#FCD34D">ipsentry/</tspan><tspan>  </tspan><tspan fill="#6EE7B7">tablist-mc/</tspan></text>
+      <text x="692" y="209"><tspan fill="#67E8F9">auramirror/</tspan><tspan>  </tspan><tspan fill="#C4B5FD">rosterops/</tspan><tspan>  </tspan><tspan fill="#FCD34D">json-page/</tspan><tspan>  </tspan><tspan fill="#6EE7B7">tablist-mc/</tspan></text>
       <text x="692" y="237"><tspan fill="#38BDF8">~</tspan><tspan fill="#51607A"> $ </tspan><tspan fill="#F1F5F9">cat motto.txt</tspan></text>
       <text x="692" y="265"><tspan fill="#64748B">"</tspan><tspan fill="#FDE68A">99% vibe coded, 100% shipped.</tspan><tspan fill="#64748B">"</tspan></text>
       <text x="692" y="293"><tspan fill="#38BDF8">~</tspan><tspan fill="#51607A"> $ </tspan><tspan class="cursor" fill="#67E8F9">█</tspan></text>
