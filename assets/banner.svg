@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" fill="none" role="img" aria-labelledby="title desc">
-  <title id="title">Turki — @9de</title>
+  <title id="title">Turki (@9de)</title>
   <desc id="desc">Turki, a developer in Riyadh, Saudi Arabia, building web tools, Minecraft mods, IP utilities and Android head-unit ports.</desc>
 
   <style>
@@ -49,12 +49,6 @@
       <stop offset="0" stop-color="#FFFFFF"/>
       <stop offset="0.55" stop-color="#E0F2FE"/>
       <stop offset="1" stop-color="#7DD3FC"/>
-    </linearGradient>
-
-    <linearGradient id="barGrad" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#22D3EE"/>
-      <stop offset="0.5" stop-color="#818CF8"/>
-      <stop offset="1" stop-color="#E879F9"/>
     </linearGradient>
 
     <linearGradient id="edge" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
@@ -126,14 +120,13 @@
     <g stroke="#67E8F9" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round">
       <path d="M636 40v12M630 46h12"/>
     </g>
-    <path d="M1242 320l2.6 7.4 7.4 2.6-7.4 2.6-2.6 7.4-2.6-7.4-7.4-2.6 7.4-2.6z" fill="#C4B5FD" fill-opacity="0.7"/>
 
     <!-- terminal window -->
     <rect x="664" y="52" width="552" height="256" rx="18" fill="url(#cardGrad)" fill-opacity="0.92" stroke="url(#cardStroke)" stroke-width="1.2" filter="url(#shadow)"/>
     <circle cx="692" cy="73" r="6" fill="#FF5F57"/>
     <circle cx="714" cy="73" r="6" fill="#FEBC2E"/>
     <circle cx="736" cy="73" r="6" fill="#28C840"/>
-    <text class="mono" x="940" y="78" text-anchor="middle" font-size="13.5" fill="#7C8BA1">turki@9de — zsh</text>
+    <text class="mono" x="940" y="78" text-anchor="middle" font-size="13.5" fill="#7C8BA1">turki@9de: ~</text>
     <line x1="664" y1="94" x2="1216" y2="94" stroke="#FFFFFF" stroke-opacity="0.07"/>
 
     <g class="mono" font-size="17">
@@ -145,9 +138,6 @@
       <text x="692" y="265"><tspan fill="#64748B">"</tspan><tspan fill="#FDE68A">99% vibe coded, 100% shipped.</tspan><tspan fill="#64748B">"</tspan></text>
       <text x="692" y="293"><tspan fill="#38BDF8">~</tspan><tspan fill="#51607A"> $ </tspan><tspan class="cursor" fill="#67E8F9">█</tspan></text>
     </g>
-
-    <!-- top accent bar -->
-    <rect x="0" y="0" width="1280" height="5" fill="url(#barGrad)"/>
   </g>
 
   <!-- outer border -->

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="120" viewBox="0 0 1280 120" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">Thanks for stopping by</title>
-  <desc id="desc">Terminal prompt reading: echo "thanks for stopping by" — with a note to open an issue on any repo for suggestions, ideas or collabs.</desc>
+  <desc id="desc">Terminal prompt reading: echo "thanks for stopping by", followed by a note to open an issue on any repo for suggestions, ideas or collabs.</desc>
 
   <style>
     .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
@@ -61,7 +61,7 @@
     <rect width="1280" height="120" fill="url(#dots)"/>
 
     <text class="mono" x="640" y="50" text-anchor="middle" font-size="20"><tspan fill="#38BDF8">~</tspan><tspan fill="#51607A"> $ </tspan><tspan fill="#F1F5F9">echo </tspan><tspan fill="#64748B">"</tspan><tspan fill="#FDE68A">thanks for stopping by</tspan><tspan fill="#64748B">"</tspan><tspan> </tspan><tspan class="cursor" fill="#67E8F9">█</tspan></text>
-    <text class="sans" x="640" y="84" text-anchor="middle" font-size="15.5" font-weight="500" fill="#94A3B8">Suggestions, ideas or collabs? Open an issue on any repo — always happy to hear from you.</text>
+    <text class="sans" x="640" y="84" text-anchor="middle" font-size="15.5" font-weight="500" fill="#94A3B8">Suggestions, ideas or collabs? Open an issue on any repo. Always happy to hear from you.</text>
 
     <rect x="0" y="116" width="1280" height="4" fill="url(#barGrad)"/>
   </g>
